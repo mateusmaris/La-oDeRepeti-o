@@ -1,0 +1,39 @@
+        * {
+            margin: 0 auto;
+            padding: 7px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        form {
+            width: 400px;
+            border: 1px solid black;
+            border-radius: 5px;
+            background-color: white;
+        }
+
+        legend {
+            font-size: 30px;
+        }
+
+        input {
+            width: 95.5%;
+        }
+
+        .submit {
+            width: 100%;
+
+        }
+
+        body {
+            background-image: url(_images/images.jpg);
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        .submit:hover {
+            background-color: gray;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
